@@ -72,5 +72,6 @@
   sample.json = async (prompt, opts) => parseJSON(await ask(prompt, opts, true));
   sample.limits = async () => ({ images: true, webSearch: true });
 
+  window.supperSite = true; // the live site can show recipe photos
   window.claude = { use: async name => (name === 'db' ? db : name === 'sample' ? sample : null) };
 })();
